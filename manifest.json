@@ -1,7 +1,7 @@
 {
-    "manifest-version": 3,
+    "manifest_version": 3,
     "name":"AI Summary for Articles",
-    "version":0.1,
+    "version":"1.0",
 
     "permission":["scripting","activeTab","storage"],
 

@@ -1,0 +1,18 @@
+function getArticle(){
+    const article = document.querySelector("aricle");
+    if(article) {
+        return article.innerText;
+    }
+    const paragraphs = Array.from(document.querySelectorAll('p'));
+
+    return paragraphs.map((p)=>{
+        p.innerText.join('\n')
+    })
+}
+
+chrome.runtime.onMessage.addListener((req,sender,response)=>{
+    if(req.type =="GET_ARTICLE_TEXT"){
+        const text = getArticle();
+        sendResponse({text})
+    }
+})
