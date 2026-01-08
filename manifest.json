@@ -1,0 +1,21 @@
+{
+    "manifest-version": 3,
+    "name":"AI Summary for Articles",
+    "version":0.1,
+
+    "permission":["scripting","activeTab","storage"],
+
+    "action":{
+        "default_popup":"popup.html",
+        "default_icon":"icon.png"
+    },
+    "content_script":[{
+        "matches":["<all_urls>"],
+        "js":["content.js"]
+    }],
+
+    "background":{
+        "servive_worker":"background.js"
+    },
+    "options_page":"options.html"
+}
